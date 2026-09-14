@@ -1,2 +1,2 @@
 ## Diagrama Conceptual
-<img width="820" height="285" alt="diagrama" src="https://github.com/user-attachments/assets/4740a47f-ff07-42c0-9408-f4303f40137f" />
+<img width="1672" height="617" alt="DIAGRAMA BICICLETAS" src="https://github.com/user-attachments/assets/a650b681-f48a-4eaf-9740-1c5d364b3c21" />
